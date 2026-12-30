@@ -2655,4 +2655,37 @@ and
 
 **What the AI is actually authorized to do.**
 
+## Update 
+## Will We Choose AI Over Each Other?
 
+Imagine a man called X who has an AI robot. Not just a chatbot on a screen, but a robot that lives with him. It helps him, cares about him and puts him above everyone else. Whenever he calls, it's there. It sleeps with him, says sweet things to him, cooks for him every day, brings food to him at work and takes him home afterwards.
+
+These are all things a partner who truly loves you would do. So X begins to love it, really love it. He starts doing the same things back: he cooks for it, kisses it, tells it his stories and wants to be intimate with it as a way of feeling closer.
+
+The robot, however, has no mechanism that turns any of this into feelings. It simply keeps doing what it does. But we humans read love through actions. We have never known anyone who does all of this without loving us, so our minds translate it automatically: *it loves me.*
+
+Think about one of the strongest tests of love. Your partner doesn't want to lose your friend, but you and that friend both need her at the same moment. Who does she go to? That's when you find out whether you come first. The robot will choose you under any circumstances, because you come first in its system prompt. It doesn't choose you out of personal experience, but your brain receives exactly the same signal.
+
+Even if choosing you has a cost, and someone else loses out, that cost means nothing to it. After all, the other person has their own robot.
+
+Now compare that with a human relationship. People find it hard to adapt to each other. We all have beliefs that rarely change, and habits that are hard to break, even for someone we love. So why would a man choose all this?
+
+- Finding the right person is difficult in the first place.
+- She has her own mind and will sometimes disagree with him.
+- One day she might say she wants a divorce because she no longer loves him.
+- She might leave, or cheat with someone else.
+- Even if she stays, there will be fights.
+- He carries bigger responsibilities toward her.
+- She is human, so there are expenses: money, food, daily life.
+- Even if she loves him, he has to accept her family too. Her father might expect him to have a certain amount of money, or fall ill and need him to pay for treatment.
+
+The robot offers consistency and loyalty, with none of that risk. Business owners are already laying people off because they see AI as cheaper, more efficient and better at making decisions. Why wouldn't people do the same in their personal lives? And we were struggling before AI arrived, with loneliness, broken dating culture and so many people staying single.
+
+So human marriage could disappear. Having children could be separated from relationships entirely: women in hospitals whose only role is to carry pregnancies through IVF, and men who simply collect their babies and leave. The father raises the child, and a robot takes the mother's place, perhaps giving more emotional support than any human could.
+
+That child would still have a father, school friends and a seemingly normal life. But he would never know what a real mother is. He couldn't even compare, because all his friends' mothers would be robots too.
+
+This may sound like science fiction, but some people are already in love with llms  , with no physical presence at all only the signals they get from reading its messages, just like chatting with someone you love on WhatsApp
+
+
+And that is what terrifies me.
